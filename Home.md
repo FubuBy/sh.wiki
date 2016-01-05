@@ -1,3 +1,4 @@
+## trait Singleton
 `trait Singleton`
 `{`
     `static private $instance = null;`
